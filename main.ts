@@ -9,4 +9,4 @@ const excuse: string =
 
 writeFileSync(`${outDir}/entry.txt`, excuse, "utf8");
 
-// Custody of the other 25 letters is still in court.
+// Custody of the other 25 letters is still pending in court.
